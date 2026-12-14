@@ -203,7 +203,11 @@ for all JS-derived stacks).
 ## 13. Workflow (all stacks)
 
 1. Plan — restate the goal, the files involved, and how to verify. Keep it short.
-2. Branch — one focused branch per change, from a clean tree.
+2. Worktree & branch — use a dedicated git worktree for all work instead of
+   the main checkout (unless explicitly told otherwise). Manage worktrees via
+   a worktree CLI (e.g. [`wt`](https://github.com/timvw/wt)) when installed;
+   otherwise use plain `git worktree`. One focused branch per change, from a
+   clean tree.
 3. Code — smallest diff that does the job; follow §§1–12; no unrelated reformats.
 4. Validate locally — lint first, then typecheck, then tests, then the app
    (dev servers / in-process route drives / targeted checks). Fix everything
